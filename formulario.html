@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/formulario-de-contacto.png">
+    
+    <link rel="stylesheet" href="estilos/formulario.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+    <title>Registro de Estancia - Imperial Bliss Madrid</title>
+</head>
+<body>
+
+   <nav class="barra-navegacion" tabindex="0"> <a href="index.html" class="logo">IMPERIAL BLISS</a>
+
+        <div class="icon">
+            <i class="fa fa-bars"></i>
+        </div>
+
+        <ul class="enlaces-navegacion">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Habitaciones.html">Habitaciones</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li class="menu-desplegable">
+                <a href="SobreNosotros.html">Contacto</a>
+                <ul class="sub-menu">
+                    <li><a href="SobreNosotros.html">Sobre nosotros</a></li>
+                </ul>
+            </li>
+            <li><a href="formulario.html" class="btn-reservar-movil">Reservar</a></li>
+        </ul>
+
+        <a href="formulario.html" class="btn-reservar-nav">Reservar</a>
+    </nav>
+    <main class="main-content">
+        <div class="form-container">
+            <h1>REGISTRO DE ESTANCIA</h1>
+            <p class="subtitle">Complete sus datos para finalizar la reserva en nuestro refugio de serenidad.</p>
+
+            <form>
+                <div class="form-grid">
+                    <div class="full-width">
+                        <label>NOMBRE Y APELLIDOS</label>
+                        <input type="text">
+                    </div>
+                    <div>
+                        <label>TELÉFONO</label>
+                        <input type="tel">
+                    </div>
+                    <div>
+                        <label>SEGUNDO TELÉFONO</label>
+                        <input type="tel">
+                    </div>
+                    <div class="full-width">
+                        <label>DOMICILIO, LOCALIDAD Y CP</label>
+                        <input type="text" placeholder="Dirección completa">
+                    </div>
+                </div>
+
+                <div class="section-header">DETALLES DE LA ESTANCIA</div>
+
+                <div class="form-grid">
+                    <div>
+                        <label>FECHA DE ENTRADA</label>
+                        <input type="date">
+                    </div>
+                    <div>
+                        <label>FECHA DE SALIDA</label>
+                        <input type="date">
+                    </div>
+                    <div>
+                        <label>HORA DE LLEGADA (EST.)</label>
+                        <input type="time">
+                    </div>
+                    <div>
+                        <label>Nº DE ADULTOS</label>
+                        <input type="number" value="1">
+                    </div>
+                    <div class="full-width">
+                        <label>PETICIONES PERSONALES</label>
+                        <textarea rows="4"></textarea>
+                    </div>
+                </div>
+
+                <div class="section-header">GARANTÍA DE PAGO</div>
+
+                <div class="form-grid">
+                    <div class="full-width">
+                        <label>NÚMERO DE TARJETA</label>
+                        <input type="text" placeholder="0000 0000 0000 0000">
+                    </div>
+                    <div>
+                        <label>FECHA DE CADUCIDAD</label>
+                        <input type="text" placeholder="--------- de ----">
+                    </div>
+                    <div>
+                        <label>F. NACIMIENTO (TITULAR)</label>
+                        <input type="date">
+                    </div>
+                </div>
+                <div class="submit-container">
+                    <button type="submit" class="btn-final-reserva">RESERVAR</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-info">
+                <h2>IMPERIAL BLISS</h2>
+                <p>Una experiencia inolvidable.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacidad</a>
+                <a href="#">Términos</a>
+                <a href="#">Prensa</a>
+                <a href="#">Sostenibilidad</a>
+            </div>
+            <div class="footer-legal">
+                © 2026 Imperial Bliss Madrid. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

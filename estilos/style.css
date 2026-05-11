@@ -1,0 +1,517 @@
+/*Estilos Generales*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FFF8F4;
+    color: #221A12;
+    line-height: 1.6;
+}
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+}
+a {
+    text-decoration: none;
+}
+.contenedor-maximo {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+/*Nav y Menu Desplegable*/
+.barra-navegacion {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background-color: rgba(255, 248, 244, 0.95);
+    backdrop-filter: blur(10px);
+    /* Explicar esto */
+    border-bottom: 1px solid rgba(61, 43, 31, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    color: #3D2B1F;
+}
+
+.enlaces-navegacion {
+    display: flex;
+    list-style: none;
+}
+
+.enlaces-navegacion li {
+    position: relative;
+    margin-right: 32px;
+}
+
+.enlaces-navegacion li:last-child {
+    margin-right: 0;
+}
+
+.enlaces-navegacion a {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #4F453F;
+    transition: color 0.3s;
+}
+
+.enlaces-navegacion a:hover {
+    color: #3D2B1F;
+}
+
+/* Estilos del Submenú */
+.sub-menu {
+    position: absolute;
+    top: 100%;
+    right: 1;
+    /* Alineado a la derecha */
+    left: auto;
+    background-color: #FFF8F4;
+    border: 1px solid rgba(61, 43, 31, 0.1);
+    list-style: none;
+    min-width: 160px;
+    display: none;
+    padding: 10px 0;
+    text-align: right;
+}
+
+.sub-menu a {
+    display: block;
+    padding: 10px 20px;
+    font-size: 11px;
+}
+
+.menu-desplegable:hover .sub-menu {
+    display: block;
+}
+
+.btn-reservar-nav {
+    background-color: #3D2B1F;
+    color: #FFFFFF;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 12px 24px;
+}
+
+.btn-reservar-nav:hover {
+    background-color: #26170C;
+}
+
+/*Portada Principal*/
+.portada-principal {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(61, 43, 31, 0.4), rgba(61, 43, 31, 0.4)), url('../img/fondoindex.png');
+    /* Explicar esto */
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: 100vw 100vh;
+}
+/* Mas estilos portada */
+.contenido-portada { 
+    text-align: center;
+    color: #FFFFFF;
+    padding: 0 40px;
+}
+/* Estilo Portada */
+.contenido-portada h1 {
+    font-size: 64px;
+    margin-bottom: 24px;
+}
+/* Parrafo Portada */
+.contenido-portada p {
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/*Nuestra Esencia*/
+.seccion-esencia {
+    padding: 120px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* Texto esencia y la imagen */
+.texto-esencia, .imagen-esencia {
+    width: 47%;
+}
+/* Titulo Nuestra esencia */
+.subtitulo-seccion {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #4F453F;
+    margin-bottom: 16px;
+}
+/* Titulo Nuestra esencia */
+.texto-esencia h2 {
+    font-size: 40px;
+    color: #3D2B1F;
+    margin-bottom: 24px;
+}
+/* Texto Nuestra esencia */
+.texto-esencia p {
+    margin-bottom: 32px;
+}
+/* Enlace Descubrir nuestra historia */
+.enlace-descubrir {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #3D2B1F;
+    border-bottom: 1px solid #3D2B1F;
+    padding-bottom: 4px;
+}
+/* Diseño de la imagen de la seccion nuestra esencia */
+.imagen-esencia img {
+    width: 100%;
+    border: 1px solid rgba(61, 43, 31, 0.15);
+}
+
+/*Servicios*/
+.seccion-servicios {
+    background-color: #FCEBDD;
+    padding: 120px 0;
+}
+/* Texto */
+.encabezado-servicios {
+    text-align: center;
+    margin-bottom: 64px;
+}
+/* Organiza la tarjeta grande y las dos tarjetas pequeñas para que formen el diseño de mosaico */
+.mosaico-servicios {
+    display: flex;
+    flex-direction: column;
+    /* Explicar Esto */
+    flex-wrap: wrap;
+    /* Explicar esto */
+    justify-content: space-between;
+    align-content: space-between;
+    height: 624px;
+}
+/* Tarjetas de spa y suites privadas */
+.tarjeta-mosaico {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(61, 43, 31, 0.15);
+    background-color: #FFF8F4;
+    width: 31.5%;
+    height: 300px;
+}
+/* Estilo Tarjeta Grande */
+.tarjeta-grande {
+    width: 66%;
+    height: 100%;
+}
+/*Como se ve la tarjeta normalmente */
+.tarjeta-mosaico img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s;
+}
+/* Efecto de Profundidad en las imagenes de servicios */
+.tarjeta-mosaico:hover img {
+    transform: scale(1.05);
+}
+/* Contenido de la tarjeta. */
+.contenido-tarjeta {
+    position: absolute;
+    bottom: 32px;
+    left: 32px;
+    color: #FFFFFF;
+}
+/* Estilos Titulo de la tarjeta. */
+.contenido-tarjeta h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+/* Estilos del texto de la tarjeta. */
+.contenido-tarjeta p {
+    font-size: 16px;
+    margin-bottom: 16px;
+    max-width: 400px;
+    color: rgba(255, 255, 255, 0.8);
+}
+/* Color y Estilo de los enlaces de las tarjetas */
+.enlace-tarjeta, .enlace-tarjeta-simple {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #FFFFFF;
+    border-bottom: 1px solid #FFFFFF;
+    padding-bottom: 4px;
+    display: inline-flex;
+    align-items: center;
+}
+/* Icono de flecha en el enlace de la tarjeta grande */
+.material-symbols-outlined {
+    font-size: 14px;
+    line-height: 1;
+    margin-left: 4px;
+}
+
+/* Pie de Pagina */
+.footer {
+    background-color: #FCEBDD;
+    padding: 80px 0;
+}
+/* Estilos de la caja del footer */
+.contenedor-footer {
+    display: flex;
+    justify-content: space-between;
+}
+/* Imperial Bliss Footer */
+.texto-footer h4 {
+    color: #3D2B1F;
+    margin-bottom: 16px;
+    font-size: 24px;
+}
+/* Privacidad, Terminos, etc */
+.enlaces-footer a {
+    display: block;
+    margin-bottom: 16px;
+    color: #4F453F;
+}
+/* Hover Privacidad, Terminos, etc */
+.enlaces-footer a:hover {
+    text-decoration: underline;
+}
+.btn-reservar-movil {
+    display: none;
+}
+
+/* Ocultamos el icono de barras en PC */
+.icon {
+    display: none;
+    font-size: 24px;
+    color: #3D2B1F;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+
+    /* Quitamos el borde azul que sale por defecto al hacer foco */
+    .barra-navegacion:focus {
+        outline: none;
+    }
+
+    /* 1. La barra ahora siempre ocupa el 100% de ancho para el fondo */
+    .barra-navegacion {
+        position: fixed;
+        top: 0;
+        left: 0;
+        /* Aseguramos que empiece desde el borde izquierdo */
+        width: 100%;
+        z-index: 100;
+        background-color: rgba(255, 248, 244, 0.95);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(61, 43, 31, 0.1);
+
+        /* Importante: Quitamos el padding lateral de aquí y lo manejamos abajo */
+        padding: 16px 0;
+        display: flex;
+        justify-content: center;
+        /* Centramos el contenido interno */
+    }
+
+    /* CAMBIO CLAVE: Al hacer clic (foco), la barra se expande */
+    .barra-navegacion:focus,
+    .barra-navegacion:focus-within {
+        height: 450px;
+        /* Ajusta según necesites */
+        background-color: #FFF8F4;
+    }
+
+    .logo {
+        flex: 1;
+    }
+
+    .icon {
+        display: block;
+        padding: 5px;
+    }
+
+    .enlaces-navegacion {
+        width: 100%;
+        flex-direction: column;
+        padding: 20px 0;
+        border-top: 1px solid rgba(61, 43, 31, 0.1);
+        display: none;
+        /* Cambiamos opacity por display para asegurar el clic */
+    }
+
+    /* Mostramos la lista cuando la barra tiene el foco */
+    .barra-navegacion:focus .enlaces-navegacion,
+    .barra-navegacion:focus-within .enlaces-navegacion {
+        display: flex;
+    }
+
+    .enlaces-navegacion li {
+        margin: 15px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .btn-reservar-movil {
+        display: inline-block;
+        background-color: #3D2B1F;
+        color: #FFFFFF !important;
+        padding: 12px 30px;
+        border-radius: 4px;
+    }
+
+    .btn-reservar-nav {
+        display: none;
+    }
+}
+/* =========================================
+   OPTIMIZACIÓN POR DISPOSITIVOS
+   ========================================= */
+
+/* 1. DISPOSITIVOS GRANDES (Ancho fijo > 1300px) */
+@media screen and (min-width: 1300px) {
+    /* Quitamos .barra-navegacion de aquí para que el fondo sea siempre 100% */
+    .contenido-pagina, .contenedor-footer {
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Ajustamos el interior de la nav para que no se estire infinitamente */
+    .barra-navegacion {
+        padding-left: calc((100% - 1200px) / 2 + 40px);
+        padding-right: calc((100% - 1200px) / 2 + 40px);
+    }
+}
+/* 2. TABLET HORIZONTAL (992px a 1299px) */
+@media screen and (max-width: 1299px) and (min-width: 992px) {
+    .card {
+        width: 45%;
+        /* Salen 2 cartas por fila */
+        height: 300px;
+    }
+}
+
+/* 3. TABLET VERTICAL (769px a 991px) */
+@media screen and (max-width: 991px) and (min-width: 769px) {
+    .card {
+        width: 80%;
+        /* Cartas más anchas y centradas */
+        height: 350px;
+    }
+
+    .titulo-seccion {
+        font-size: 2rem;
+    }
+}
+
+/* 4. MÓVIL Y TABLET PEQUEÑA (Hasta 768px) 
+   Aquí unificamos tu menú de tres barritas */
+@media screen and (max-width: 768px) {
+    .barra-navegacion {
+        height: 70px; /* Altura cerrada */
+        overflow: hidden;
+        flex-wrap: wrap;
+        padding: 16px 20px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    /* Cuando presionamos la nav, se expande */
+    .barra-navegacion:focus,
+    .barra-navegacion:focus-within {
+        height: auto;
+        padding-bottom: 30px;
+        outline: none;
+    }
+
+    .icon {
+        display: block;
+        margin-left: auto; /* Empuja las barras a la derecha */
+    }
+
+    .enlaces-navegacion {
+        display: none; /* Oculto por defecto */
+        width: 100%;
+        flex-direction: column;
+        list-style: none;
+        padding-top: 20px;
+        border-top: 1px solid rgba(61, 43, 31, 0.1);
+    }
+
+    /* Mostramos la lista al activar el foco */
+    .barra-navegacion:focus .enlaces-navegacion,
+    .barra-navegacion:focus-within .enlaces-navegacion {
+        display: flex;
+    }
+
+    .enlaces-navegacion li {
+        margin: 15px 0;
+        text-align: center;
+    }
+
+    /* Estilo para el botón de reserva que debe aparecer en el menú */
+    .btn-reservar-movil {
+        display: inline-block !important;
+        background-color: #3D2B1F;
+        color: #FFFFFF !important;
+        padding: 12px 30px;
+        margin-top: 10px;
+    }
+
+    .btn-reservar-nav {
+        display: none; /* Ocultamos el botón de escritorio */
+    }
+    .btn-reservar-movil {
+        display: inline-block !important; /* Fuerza la visibilidad */
+        background-color: #3D2B1F;
+        color: #FFFFFF !important; /* Asegura el color blanco */
+        padding: 12px 30px;
+        margin-top: 15px;
+        border-radius: 4px;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+}
+
+/* 5. TELÉFONO HORIZONTAL (Landscape) */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+
+    .barra-navegacion:focus,
+    .barra-navegacion:focus-within {
+        height: 100vh;
+        /* Ocupa toda la pantalla para poder hacer scroll */
+        overflow-y: auto;
+    }
+
+    .card {
+        width: 45%;
+        /* En horizontal caben 2 de nuevo */
+        height: 220px;
+    }
+
+    .contenido-pagina {
+        margin-top: 80px;
+    }
+}
